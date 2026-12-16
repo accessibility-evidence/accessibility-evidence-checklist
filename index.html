@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<!--
+  Provenance: Tim approval DEC-20261215-01 (2026-12-15, via DB-00 HQ)
+  -> DB-01 §21 exact text (DB-06 §15 PASS) -> DB-03 HTML build, no wording drift.
+  Revision: DEC-20261215-02 Buttondown form (exact §21 consent,
+  unchecked, double opt-in); DB-06 re-check before deploy.
+  No trackers, no third-party scripts, no external assets. $0 spend.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility Evidence Checklist for Shopify Stores — what automated checks can and can't show</title>
+<meta name="description" content="Free checklist + dated evidence-log template for Shopify stores — what automated checks can and can't show. Read it here, no email required.">
+<style>
+  :root {
+    --text: #1a1a1a;
+    --muted: #3d3d3d;
+    --bg: #ffffff;
+    --accent: #0a4d9e;
+    --accent-hover: #073a78;
+    --border: #5a5a5a;
+    --panel: #f2f5f9;
+    --focus: #0a4d9e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -4rem;
+    z-index: 10;
+    background: var(--bg);
+    color: var(--accent);
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--focus);
+    border-radius: 0.25rem;
+  }
+  .skip-link:focus { top: 1rem; }
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  h1 {
+    font-size: 2.25rem;
+    line-height: 1.2;
+    margin: 0 0 1rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin: 2.5rem 0 1rem;
+  }
+  .sub { font-size: 1.25rem; color: var(--muted); margin: 0 0 1rem; }
+  .disclaimer {
+    background: var(--panel);
+    border-left: 4px solid var(--accent);
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+  }
+  .disclaimer p { margin: 0; }
+  ol.checklist { padding-left: 1.75rem; }
+  ol.checklist > li { margin: 0 0 1.25rem; padding-left: 0.25rem; }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 36rem; }
+  caption { text-align: left; font-weight: 600; padding: 0 0 0.5rem; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.625rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--panel); }
+  td { height: 2.75rem; }
+  form { margin-top: 1.5rem; }
+  .field { margin: 0 0 1.25rem; }
+  label { display: block; font-weight: 600; margin: 0 0 0.375rem; }
+  input[type="email"] {
+    display: block; width: 100%; min-height: 2.75rem;
+    padding: 0.625rem 0.75rem; font: inherit; color: var(--text);
+    background: var(--bg); border: 2px solid var(--border); border-radius: 0.25rem;
+  }
+  .check {
+    display: flex; align-items: flex-start; gap: 0.75rem;
+    min-height: 2.75rem; padding: 0.5rem 0; font-weight: 400; cursor: pointer;
+  }
+  .check input[type="checkbox"] {
+    flex: none; width: 1.5rem; height: 1.5rem;
+    margin: 0.125rem 0 0; accent-color: var(--accent);
+  }
+  button {
+    min-height: 2.75rem; padding: 0.75rem 1.5rem; font: inherit; font-weight: 700;
+    color: #ffffff; background: var(--accent);
+    border: 2px solid var(--accent); border-radius: 0.25rem; cursor: pointer;
+  }
+  button:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+  a { color: var(--accent); text-underline-offset: 0.15em; }
+  a:hover { color: var(--accent-hover); }
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+  @media (forced-colors: active) {
+    button, input[type="email"], th, td { border: 1px solid ButtonText; }
+    .disclaimer { border-left-color: Highlight; }
+  }
+  @media print {
+    body { font-size: 12pt; }
+    main { max-width: none; padding: 0; }
+    .skip-link, form { display: none; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<main id="main">
+  <h1>Accessibility evidence, not overlay promises.</h1>
+  <p class="sub">Free checklist + dated evidence-log template for Shopify stores — what automated checks can and can't show. Read it here, no email required.</p>
+
+  <h2>Accessibility Evidence Checklist for Shopify Stores — what automated checks can and can't show</h2>
+
+  <div class="disclaimer">
+    <p><em>Educational information only, not legal advice and not an accessibility audit. Using this checklist does not make a store compliant with the ADA, EAA, WCAG, or any other law or standard. For legal obligations, consult a qualified professional; for conformance, commission manual testing.</em></p>
+  </div>
+
+  <p>An overlay or automated scan alone cannot establish that a store conforms to WCAG or meets a legal requirement. Automated checks detect only a subset of issues; many criteria require manual testing, including with assistive technology.</p>
+
+  <ol class="checklist">
+    <li>Scan home, collection, product, cart, and checkout-entry pages with an axe-core-based tool; save dated results. A scanner score is not conformance.</li>
+    <li>Fix in theme code: contrast, labels, focus states, alt text, heading order. Re-scan; keep before/after.</li>
+    <li>Manual pass: keyboard-only checkout path, focus order, meaningful link text, 200% zoom, screen-reader spot check.</li>
+    <li>Evidence log: date | page | issue | fix | re-scan result | owner. Update monthly and after theme changes.
+      <div class="table-wrap">
+        <table>
+          <caption>Evidence log</caption>
+          <thead>
+            <tr>
+              <th scope="col">date</th>
+              <th scope="col">page</th>
+              <th scope="col">issue</th>
+              <th scope="col">fix</th>
+              <th scope="col">re-scan result</th>
+              <th scope="col">owner</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </li>
+    <li>Accessibility statement (template — edit to reflect only what you have actually tested): "[Store] aims to improve accessibility. Known limitations: [list]. Feedback: [contact]. Last reviewed: [date]." No pre-filled conformance claim.</li>
+    <li>Get qualified help for legal questions or complex custom themes.</li>
+  </ol>
+
+  <h2>Optional email</h2>
+  <p>We're exploring a possible $19/mo scanner + evidence-log tool; it does not exist yet and no launch date is promised. No payment taken.</p>
+
+  <!-- Capture per DEC-20261215-02 + HQ 2026-12-15: Buttondown free tier,
+       metadata fields blocked -> email-only form, double opt-in ON,
+       tracking OFF. Consent checkbox unnamed (client-side required only,
+       nothing extra submitted). DB-06 re-checks final hash. -->
+  <form method="post" action="https://buttondown.com/api/emails/embed-subscribe/accessibility-evidence" aria-describedby="privacy-notice">
+    <div class="field">
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+    </div>
+    <input type="hidden" name="embed" value="1">
+    <p class="privacy" id="privacy-notice">Privacy notice: This page is hosted by Netlify, Inc., which may process technical logs (e.g. IP address, browser type) to deliver and secure the page. If you subscribe, Buttondown processes your email address only to send the template and project updates. No sale/sharing, no advertising trackers. You will receive a confirmation email; you are only added if you confirm. We delete the list ≤90 days after the test ends, and delete your details sooner on request to dough-boi@muse.ai. Every update includes an unsubscribe link.</p>
+    <div class="field">
+      <label class="check" for="consent">
+        <input type="checkbox" id="consent" required>
+        <span>Email me the checklist template and occasional updates about this project. I can unsubscribe anytime.</span>
+      </label>
+    </div>
+    <button type="submit">Subscribe</button>
+  </form>
+</main>
+</body>
+</html>
