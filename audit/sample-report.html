@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index, follow"><title>Sample accessibility evidence review — Dawn demo store</title>
+<style>body{font-family:system-ui,sans-serif;line-height:1.55;max-width:46rem;margin:auto;padding:1.5rem;color:#17202a}h1{line-height:1.2}.notice{border:2px solid #17202a;padding:1rem}table{border-collapse:collapse}td,th{border:1px solid #666;padding:.4rem;text-align:left}:focus-visible{outline:3px solid #005fcc;outline-offset:2px}@media(prefers-reduced-motion:reduce){*{transition:none!important}}</style></head>
+<body><a href="#main">Skip to content</a><main id="main">
+<h1>Sample accessibility evidence review</h1>
+<p class="notice"><strong>AI disclosure:</strong> produced by an AI agent team, not a human accessibility consultant or law firm. Educational evidence report only — not legal advice, certification, or a compliance guarantee. Sample target is Shopify's official public Dawn demo store; no forms submitted, nothing added to cart, nobody contacted.</p>
+<h2>Scope and method</h2>
+<p>Date: 2026-12-16. Six public URLs in this sample (paid review covers up to 5 pages/templates): home, /collections/bags, /products/small-naomi-gummy, /cart, /search, /pages/contact-us (all theme-dawn-demo.myshopify.com). Tools: Muse browser rendered-page/accessibility-tree inspection (browser/tool versions not exposed to the reviewer — unknown, not guessed). Method: rendered-page inspection, accessibility-tree names/roles/headings, narrow ~540px viewport screenshots, search-dialog open/Escape test, short home-page keyboard-focus test. WCAG criteria below are references only, not conformance verdicts.</p>
+<h2>Summary</h2>
+<p>Findings: 0 critical, 1 serious, 4 moderate, 2 minor. Positives on all six pages: “Skip to content” link, exactly one H1, named Search button and Cart link, labelled newsletter email, named social links.</p>
+<h2>Findings</h2>
+<h3>F-01 Serious — Product gallery media buttons have no image description</h3><p><em>Severity rationale: blocks product-view information on purchase path.</em></p>
+<p>Page: /products/small-naomi-gummy. Evidence: gallery controls are named only “Open media 1 in modal” through “Open media 12 in modal”; no product-view description exposed. Why: screen-reader users hear numbers, not what each view shows. WCAG reference: 1.1.1 Non-text Content. Fix: give each media button a descriptive name (e.g. “Open media 2: side view of Small Naomi in white”) or mark decorative images appropriately. Retest: tab through gallery; each button name describes its image.</p>
+<h3>F-02 Moderate — Home H1 is brand only</h3><p><em>Severity rationale: orientation cost, content still reachable.</em></p>
+<p>Page: home. Evidence: sole H1 accessible text is “Dawn”; content starts at H2 “Browse our latest products.” WCAG reference: 1.3.1 / 2.4.6. Fix: make H1 describe the page (visually hidden if design requires). Retest: heading list shows descriptive H1.</p>
+<h3>F-03 Moderate — Product image alt repeats name and adjacent link</h3><p><em>Severity rationale: redundant announcements slow browsing.</em></p>
+<p>Pages: home, collection, cart. Evidence: image “Stormi” beside heading/link “Stormi”; “Bags” image alt duplicates “Bags” link. WCAG reference: 1.1.1. Fix: descriptive alt or empty alt where link text already names it. Retest: accessibility tree shows no duplicated announcement.</p>
+<h3>F-04 Moderate — Link purpose depends on context</h3><p><em>Severity rationale: context-dependent, understandable in page flow.</em></p>
+<p>Pages: home, collection, product. Evidence: “Shop now” and product-name-only links (“Hari”, “Mackenzie”) don't describe destination/product type out of context. WCAG reference: 2.4.4. Fix: add visually-hidden context or descriptive names. Retest: links list is understandable alone.</p>
+<h3>F-05 Moderate — Form labels shown inside empty fields</h3><p><em>Severity rationale: labels exist for AT; visual persistence/contrast risk.</em></p>
+<p>Pages: search, contact, newsletter site-wide. Evidence: “Search”, “Email”, “Name”, “Comment” appear as in-field gray text, not persistent external labels (accessible names exist in tree). WCAG reference: 1.4.3 / 3.3.2. Fix: persistent visible labels; measure placeholder contrast. Retest: label remains visible with field filled.</p>
+<h3>F-06 Minor — Two fields named “Email” on contact page</h3><p><em>Severity rationale: distinguishable by context.</em></p>
+<p>Page: /pages/contact-us. Evidence: contact email and newsletter email share accessible name “Email”. Fix: distinguish (“Email for replies” / “Email for newsletter”). Retest: forms list shows distinct names.</p>
+<h3>F-07 Minor — Payment/social footer verbosity and small targets</h3><p><em>Severity rationale: verbosity/unmeasured size observation only.</em></p>
+<p>Pages: all. Evidence: payment images individually named (Visa, Mastercard, …); footer/social/gallery controls appeared small and closely spaced at narrow viewport — unmeasured observation only, not a measured failure; sizes not measured. WCAG reference: 1.1.1 / 2.5.8. Fix: group payment marks with one label; measure targets ≥24px. Retest: measured sizes recorded.</p>
+<h2>Not checked</h2>
+<ul><li>Screen-reader announcement order/live regions</li><li>Full keyboard path, menus, filters, gallery modal, focus trapping (except home search Escape, which returned focus correctly)</li><li>Zoom/reflow at 320 CSS px, desktop layout</li><li>Measured contrast ratios and target sizes (gray-on-white supporting text flagged for measurement)</li><li>HTML lang attribute (not exposed in rendered view)</li><li>Populated cart/checkout, search results, form errors/success</li></ul>
+<h2>Fix priority and retest</h2>
+<p>Fix F-01 first (purchase-path information), then F-02–F-05, then F-06–F-07. Each finding's retest step above is the acceptance check; record date, page, and result in the evidence log template supplied with a paid review.</p>
+</main></body></html>
