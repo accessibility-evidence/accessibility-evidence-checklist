@@ -5,7 +5,7 @@ Educational information only, not legal advice and not an accessibility audit. U
 
 ## Pages
 - [Free checklist](https://accessibility-evidence.netlify.app/)
-- [Free 1-page accessibility snapshot + $299 evidence review](https://accessibility-evidence.netlify.app/audit/)
+- [Free 1-page accessibility snapshot + $199 evidence review](https://accessibility-evidence.netlify.app/audit/)
 - [Sample evidence review report](https://accessibility-evidence.netlify.app/audit/sample-report.html)
 - [Shopify accessibility checklist](https://accessibility-evidence.netlify.app/shopify-accessibility-checklist.html)
 - [Accessibility evidence log](https://accessibility-evidence.netlify.app/accessibility-evidence-log.html)
